@@ -1,0 +1,9 @@
+transformers
+tokenizers
+peft
+accelerate
+datasets
+torch
+scipy
+tensorboard
+protobuf
